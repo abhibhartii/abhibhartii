@@ -1,53 +1,43 @@
-# <h1 align="center">⚡ Hi, I'm Abhishek Bharti! 👋</h1>
-<h3 align="center">`Cybersecurity Enthusiast | Linux Power User | Open Source Explorer`</h3>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abhibhartii&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-</p>
-<br/>
-<div align="center">
-  
----
-## 🚀 About Me
-  
-I am a Final Year Student from Bhopal, MP, building a career in **Information Security** and **Cybersecurity**.
-My niche is advanced mobile terminal emulation and automation via **Termux** and **Kali NetHunter**.
-I am also interested in Stock Market analysis, AI Content Creation, and Linux System Administration.
----
-</div>
-<br/>
-<div align="center">
-## 🛠️ Technical Arsenal
+# 💫 Hi 👋, I'm Abhishek Bharti
+**A passionate Cybersecurity Enthusiast || Linux Power User || Penetration Tester from India**
 
-| Category | Skills & Tools |
-| :--- | :--- |
-| **OS & Environments** | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat&logo=android&logoColor=white) ![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat&logo=kali-linux&logoColor=white) |
-| **Core Tools** | ![Termux](https://img.shields.io/badge/-Termux-000000?style=flat&logo=termux&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white) |
-| **Languages** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white) |
-| **Knowledge Areas** | `Penetration Testing` &nbsp; `Network Security` &nbsp; `Vulnerability Assessment` &nbsp; `Automation` |
+Email Me 👉 ✉️ **abhishekbharti93022@gmail.com** For Collaboration/Project. 😊😊
 
-</div>
-<br/>
-<br/>
-<div align="center">
-## 📊 My GitHub Stats
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=abhibhartii&show_icons=true&theme=tokyonight&count_private=true" />
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhibhartii&layout=compact&theme=tokyonight" />
-</p>
-</div>
-<br/>
-<br/>
-<div align="center">
+- 🔭 **I’m currently working on:** Linux Automation & Termux Scripts
+- 🌱 **I’m currently learning:** Ethical Hacking & Advanced Python
+- 👯 **I’m looking to collaborate on:** Open Source Security Tools
+- 🤔 **I’m looking for help with:** Network Security & Vulnerability Assessment
+- 💬 **Ask me about:** Termux, Kali Linux, and Stock Market
+- 📫 **How to reach me:** abhishekbharti93022@gmail.com
+- 😄 **Pronouns:** He/Him
+- ⚡ **Fun fact:** I can run a full Linux Desktop on my Android phone!
+
 ## 🔗 Let's Connect
-<a href="https://www.linkedin.com/in/abhibhartii" target="blank">
-<img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white" alt="LinkedIn" height="28" />
-</a>
-<a href="mailto:abhishekbharti93022@gmail.com" target="blank">
-<img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=Gmail&logoColor=white" alt="Email" height="28" />
-</a>
-<br/>
-<br/>
----
-*"The quieter you become, the more you are able to hear."*
----
+
+Stay updated with my technical journey on my social handles.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abhibhartii-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhibhartii) [![Instagram](https://img.shields.io/badge/Instagram-abh1__o-pink?logo=instagram&logoColor=white)](https://www.instagram.com/abh1_o) [![Facebook](https://img.shields.io/badge/Facebook-Abhishek-blue?logo=facebook&logoColor=white)](https://www.facebook.com/share/18429ZshDt/) [![Telegram](https://img.shields.io/badge/Telegram-IPS__Abhi1-lightblue?logo=telegram&logoColor=white)](https://t.me/IPS_abhi1)
+
+[![](https://visitcount.itsvg.in/api?id=abhibhartii&icon=1&color=4)](https://visitcount.itsvg.in)
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=abhibhartii&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+
+# 💻 Tech Stack:
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Termux](https://img.shields.io/badge/-Termux-000000?style=for-the-badge&logo=termux&logoColor=white) ![Android](https://img.shields.io/badge/-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Metasploit](https://img.shields.io/badge/-Metasploit-2496ED?style=for-the-badge&logo=metasploit&logoColor=white) ![Nmap](https://img.shields.io/badge/-Nmap-4F8FB3?style=for-the-badge) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=for-the-badge&logo=burp-suite&logoColor=white)
+
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=abhibhartii&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br>
+![](https://github-readme-stats.vercel.app/api?username=abhibhartii&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![](https://github-readme-streak-stats.herokuapp.com/?user=abhibhartii&theme=dark&hide_border=false)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=abhibhartii&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
